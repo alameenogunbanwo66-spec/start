@@ -1,0 +1,235 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --Light-red: hsl(0, 100%, 67%);
+  --Orangey-yellow: hsl(39, 100%, 56%);
+  --Green-teal: hsl(166, 100%, 37%);
+  --Cobalt-blue: hsl(234, 85%, 45%);
+
+  --Light-slate-blue-background: hsl(252, 100%, 67%);
+  --Light-royal-blue-background: hsl(241, 81%, 54%);
+
+  --Violet-blue-circle: hsla(256, 72%, 46%, 1);
+  --Persian-blue-circle: hsla(241, 72%, 46%, 0);
+
+  --White: hsl(0, 0%, 100%);
+  --Pale-blue: hsl(221, 100%, 96%);
+  --Light-lavender: hsl(241, 100%, 89%);
+  --Dark-gray-blue: hsl(224, 30%, 27%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1440px;
+  background-color: var(--Light-lavender);
+  font-family: "Hanken Grotesk", sans-serif;
+}
+.main {
+  width: 640px;
+  margin: auto;
+  display: flex;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  background-color: var(--White);
+  border-radius: 20px;
+}
+.left-side {
+  width: 320px;
+  background: linear-gradient(
+    to bottom,
+    var(--Light-slate-blue-background),
+    var(--Light-royal-blue-background)
+  );
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.t1 {
+  color: var(--Light-lavender);
+  font-size: 20px;
+}
+.circle {
+  background: linear-gradient(
+    to top,
+    var(--Persian-blue-circle),
+    var(--Violet-blue-circle)
+  );
+  width: 150px;
+  height: 150px;
+  border-radius: 100%;
+  padding: 30px;
+}
+.circle p {
+  color: var(--Light-lavender);
+}
+h1 {
+  font-size: 50px;
+  color: var(--Pale-blue);
+}
+p {
+  font-size: 18px;
+}
+.great {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.great h2 {
+  color: var(--Pale-blue);
+}
+.great p {
+  color: var(--Light-lavender);
+}
+.right-side {
+  width: 320px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 30px;
+}
+.right-side h2 {
+  color: var(--Dark-gray-blue);
+  font-size: 20px;
+}
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.sum1 {
+  width: 260px;
+  padding: 10px;
+  display: flex;
+  color: var(--Light-red);
+  background-color: rgb(246, 233, 233);
+  justify-content: space-between;
+  border-radius: 10px;
+}
+.sum2 {
+  width: 260px;
+  padding: 10px;
+  color: var(--Orangey-yellow);
+  background-color: rgb(241, 234, 221);
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+.sum3 {
+  width: 260px;
+  padding: 10px;
+  color: var(--Green-teal);
+  background-color: rgb(234, 245, 245);
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+.sum4 {
+  width: 260px;
+  padding: 10px;
+  color: var(--Cobalt-blue);
+  background-color: rgb(220, 220, 232);
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.sum1 div,
+.sum2 div,
+.sum3 div,
+.sum4 div {
+  display: flex;
+  gap: 10px;
+}
+
+.num {
+  color: var(--Dark-gray-blue);
+}
+span {
+  color: var(--Light-lavender);
+}
+button {
+  background-color: var(--Dark-gray-blue);
+  color: var(--Pale-blue);
+  width: 100%;
+  height: 50px;
+  border-radius: 30px;
+  padding: 10px;
+  cursor: pointer;
+}
+button:hover {
+  background: linear-gradient(
+    to bottom,
+    var(--Light-slate-blue-background),
+    var(--Light-royal-blue-background)
+  );
+}
+
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+    width: 90%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+
+  .left-side,
+  .right-side {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .left-side {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+  }
+
+  .right-side {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .t1 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  .circle {
+    width: 120px;
+    height: 120px;
+    padding: 25px;
+  }
+
+  .summary {
+    width: 100%;
+    align-items: center;
+  }
+
+  .sum1,
+  .sum2,
+  .sum3,
+  .sum4 {
+    width: 90%;
+  }
+
+  button {
+    width: 90%;
+  }
+}
+
